@@ -9,6 +9,7 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-SQL_testing-4169E1?logo=postgresql&logoColor=white)
 ![k6](https://img.shields.io/badge/k6-Performance-7D64FF?logo=k6&logoColor=white)
 ![ZAP](https://img.shields.io/badge/ZAP-Security-00549E)
+![Pact](https://img.shields.io/badge/Pact-Contract_testing-0B6B9A)
 ![Docker](https://img.shields.io/badge/Docker-Local_test_systems-2496ED?logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI-2088FF?logo=githubactions&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-AI_agents_%2B_human_gates-D97757?logo=anthropic&logoColor=white)
@@ -27,11 +28,12 @@ Each project targets one working system and reports what was actually found, inc
 | **[qa-security-zap-playwright-by-template](https://github.com/MyHanhYuuki/qa-security-zap-playwright-by-template)** | OWASP Juice Shop 20.5.0 (local) | Access control of the basket and order API, passive ZAP scan | 12 test cases · 4 access-control bugs (2 Critical) | [![CI](https://github.com/MyHanhYuuki/qa-security-zap-playwright-by-template/actions/workflows/checks.yml/badge.svg)](https://github.com/MyHanhYuuki/qa-security-zap-playwright-by-template/actions/workflows/checks.yml) |
 | **[qa-performance-k6-by-template](https://github.com/MyHanhYuuki/qa-performance-k6-by-template)** | QuickPizza 0.15.32 + PostgreSQL (local) | One journey against 9 NFRs: load, stress, spike, soak | Expected load p95 109 ms (limit 1,000 ms), 0% errors · spike reported as inconclusive | [![CI](https://github.com/MyHanhYuuki/qa-performance-k6-by-template/actions/workflows/checks.yml/badge.svg)](https://github.com/MyHanhYuuki/qa-performance-k6-by-template/actions/workflows/checks.yml) |
 | **[qa-database-sql-by-template](https://github.com/MyHanhYuuki/qa-database-sql-by-template)** | Pagila on PostgreSQL 18.7 (local) | Constraints, functions, triggers, partitions, migration, concurrency | 25 test cases · 4 High product bugs · 3 data-quality bugs (1 Critical) · race results as x/20 | [![CI](https://github.com/MyHanhYuuki/qa-database-sql-by-template/actions/workflows/checks.yml/badge.svg)](https://github.com/MyHanhYuuki/qa-database-sql-by-template/actions/workflows/checks.yml) |
+| **[qa-contract-testing-pact](https://github.com/MyHanhYuuki/qa-contract-testing-pact)** | Spring PetClinic Microservices 4.2.0 (local) | Consumer-driven contracts with Pact and a Pact Broker, resilience of the gateway with Toxiproxy | 21 test cases · 8/8 acceptance criteria · 5/5 negative controls red · circuit breaker opened at call 97 of 100 as configured · no product bugs | [![CI](https://github.com/MyHanhYuuki/qa-contract-testing-pact/actions/workflows/checks.yml/badge.svg)](https://github.com/MyHanhYuuki/qa-contract-testing-pact/actions/workflows/checks.yml) |
 | **[qa-web-api-playwright-by-template](https://github.com/MyHanhYuuki/qa-web-api-playwright-by-template)** | Toolshop (local) | Login, UI and API | 19 test cases · 4 bugs | [![CI](https://github.com/MyHanhYuuki/qa-web-api-playwright-by-template/actions/workflows/checks.yml/badge.svg)](https://github.com/MyHanhYuuki/qa-web-api-playwright-by-template/actions/workflows/checks.yml) |
 
 ## QA Agent Kit
 
-**[qa-agent-kit](https://github.com/MyHanhYuuki/qa-agent-kit)** turns what these projects learned into a reusable kit: rules, 14 agent definitions, pipelines, checklists, starter code and lessons learned. A new test project copies it and only has to provide the system under test.
+**[qa-agent-kit](https://github.com/MyHanhYuuki/qa-agent-kit)** turns what these projects learned into a reusable kit: rules, 16 agent definitions, pipelines, checklists, starter code and lessons learned. A new test project copies it and only has to provide the system under test.
 
 ```mermaid
 flowchart LR
@@ -41,6 +43,7 @@ flowchart LR
 ```
 
 - **v0.2.0**: topics for web and API, security, performance and databases; each `-by-template` project above is the real run of one topic
+- **v0.3 (in progress), advanced API testing**: contract testing with Pact, run for real in `qa-contract-testing-pact`; API fuzzing with Schemathesis next
 - **Quality of the kit itself**: an automated checker for links, codes, counts and privacy; one PM review and one QA review per topic
 
 ## How I work
@@ -54,6 +57,7 @@ flowchart LR
 ## Learning
 
 - **[istqb-study](https://github.com/MyHanhYuuki/istqb-study)**: ISTQB Foundation Level CTFL v4.0.1, notes per learning objective, practice exams and an error log
+- **[qa-learning-notes](https://github.com/MyHanhYuuki/qa-learning-notes)**: study notes in Vietnamese: modern testing practices, test design katas
 - **[learn-ai-automation-test](https://github.com/MyHanhYuuki/learn-ai-automation-test)**: the first QA pipeline with Claude Code subagents and Playwright
 - **Earlier software projects (2021–2023)**: C#, Java, C++, Dart, ASP.NET MVC, .NET Core with Angular, HTML/CSS/JavaScript
 
