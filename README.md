@@ -44,7 +44,7 @@ flowchart LR
 ```
 
 - **v0.2.0**: topics for web and API, security, performance and databases; each `-by-template` project above is the real run of one topic
-- **v0.3 (in progress), advanced API testing**: contract testing with Pact, run for real in `qa-api-contract-testing-pact`; API fuzzing with Schemathesis, run for real in `qa-api-fuzzing-schemathesis`
+- **v0.3.0, advanced API testing**: contract testing with Pact, run for real in `qa-api-contract-testing-pact`; API fuzzing and property-based testing with Schemathesis, run for real in `qa-api-fuzzing-schemathesis`
 - **Quality of the kit itself**: an automated checker for links, codes, counts and privacy; one PM review and one QA review per topic
 
 ## How I work
@@ -57,7 +57,7 @@ flowchart LR
 
 ## Learning
 
-- **[istqb-study](https://github.com/MyHanhYuuki/istqb-study)**: ISTQB Foundation Level CTFL v4.0.1, notes per learning objective, practice exams and an error log
+- **[istqb-study](https://github.com/MyHanhYuuki/istqb-study)**: ISTQB self-study for CTFL v4.0.1, CT-AI v2.0, CTAL-TA v4.0 and CTAL-TAE v2.0: lessons per learning objective, bilingual English/Vietnamese practice questions and timed mock exams, usable on the [study site](https://myhanhyuuki.github.io/qa-learning-notes/#istqb)
 - **[qa-learning-notes](https://github.com/MyHanhYuuki/qa-learning-notes)**: senior-level study notes in Vietnamese (test design, test management, quality leadership, API, automation, SQL, non-functional testing, review question banks), with a [study site](https://myhanhyuuki.github.io/qa-learning-notes/)
 - **[learn-ai-automation-test](https://github.com/MyHanhYuuki/learn-ai-automation-test)**: the first QA pipeline with Claude Code subagents and Playwright
 - **Earlier software projects (2021–2023)**: C#, Java, C++, Dart, ASP.NET MVC, .NET Core with Angular, HTML/CSS/JavaScript
